@@ -1,0 +1,6 @@
+The eye pictures in this launcher (eye.webp, glow.webp, lid.webp, lidglow.webp) are made from
+"Red Anime Eye" by Eyes Of Power, and are used with the artist's permission.
+
+They are not covered by the MIT licence in LICENSE, which applies to the code only.
+All rights in the artwork remain with Eyes Of Power. Please don't reuse it apart from this launcher
+without asking them.
